@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.12"
   name: conda-forge-tick
-  version: "2026.11.151"
+  version: "2026.12.7"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-forge-bot/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 5b0089d0175ef041036341970f81d8c6d2d221f0c6c614667d64fd9b7bc37e83
+  sha256: 5b82b7f59ba0acd7455111cdb3f2a414ee036b0b01a2aca03289f98154a7ed40
 
 build:
   number: 0
