@@ -14,7 +14,7 @@ source:
   sha256: 614ed99c288b5bd9a7e6864f72b637e93455708b89d1282808c7e2bf182f9ce8
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
@@ -37,7 +37,7 @@ requirements:
     - click
     - conda >=26
     - conda-build >=26
-    - conda-forge-feedstock-ops >=0.20.0
+    - conda-forge-feedstock-ops >=0.21.0
     - conda-forge-metadata >=2026.9.5
     - conda-forge-pinning
     - conda-libmamba-solver
@@ -61,7 +61,7 @@ requirements:
     - orjson
     - packaging
     - psutil
-    - py-rattler >=0.22.0,<0.26.0a0
+    - py-rattler >=0.28.0,<0.29.0a0
     - pydantic >=2.13
     - pydantic-extra-types
     - pydantic-settings >=2.15
@@ -88,6 +88,8 @@ tests:
   - python:
       imports:
         - conda_forge_tick
+        - conda_forge_tick.auto_tick
+        - conda_forge_tick.update_upstream_versions
       pip_check: false
       python_version:
         - ${{ python_min }}.*
