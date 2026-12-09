@@ -89,6 +89,7 @@ tests:
       imports:
         - conda_forge_tick
         - conda_forge_tick.auto_tick
+        - conda_forge_tick.update_upstream_versions
       pip_check: false
       python_version:
         - ${{ python_min }}.*
