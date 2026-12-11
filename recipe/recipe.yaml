@@ -58,7 +58,6 @@ requirements:
     - mamba >=0.23
     - msgpack-python
     - networkx >=2.8.6
-    - orjson
     - packaging
     - psutil
     - py-rattler >=0.28.0,<0.29.0a0
@@ -68,6 +67,7 @@ requirements:
     - pygithub
     - pymongo
     - pynamodb
+    - pysimdjson
     - python-dateutil
     - python-graphviz
     - rattler-build >=0.80,<0.81.0a0
@@ -90,6 +90,7 @@ tests:
         - conda_forge_tick
         - conda_forge_tick.auto_tick
         - conda_forge_tick.update_upstream_versions
+        - conda_forge_tick.lazy_json_backends
       pip_check: false
       python_version:
         - ${{ python_min }}.*
