@@ -14,7 +14,7 @@ source:
   sha256: 34ccbc9520d4123502f89f9f587dcdac07b8bdc4f69f09b5fd5309d35172f4fe
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
@@ -70,7 +70,7 @@ requirements:
     - pysimdjson
     - python-dateutil
     - python-graphviz
-    - rattler-build >=0.80,<0.81.0a0
+    - rattler-build >=0.81,<0.82.0a0
     - rattler-build-conda-compat >=1.4.23,<2
     - requests
     - ruamel.yaml
