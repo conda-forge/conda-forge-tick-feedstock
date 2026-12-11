@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.12"
   name: conda-forge-tick
-  version: "2026.12.49"
+  version: "2026.12.69"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-forge-bot/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 614ed99c288b5bd9a7e6864f72b637e93455708b89d1282808c7e2bf182f9ce8
+  sha256: 34ccbc9520d4123502f89f9f587dcdac07b8bdc4f69f09b5fd5309d35172f4fe
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
@@ -37,7 +37,7 @@ requirements:
     - click
     - conda >=26
     - conda-build >=26
-    - conda-forge-feedstock-ops >=0.21.0
+    - conda-forge-feedstock-ops >=0.22.0
     - conda-forge-metadata >=2026.9.5
     - conda-forge-pinning
     - conda-libmamba-solver
@@ -58,7 +58,6 @@ requirements:
     - mamba >=0.23
     - msgpack-python
     - networkx >=2.8.6
-    - orjson
     - packaging
     - psutil
     - py-rattler >=0.28.0,<0.29.0a0
@@ -68,6 +67,7 @@ requirements:
     - pygithub
     - pymongo
     - pynamodb
+    - pysimdjson
     - python-dateutil
     - python-graphviz
     - rattler-build >=0.80,<0.81.0a0
@@ -90,6 +90,7 @@ tests:
         - conda_forge_tick
         - conda_forge_tick.auto_tick
         - conda_forge_tick.update_upstream_versions
+        - conda_forge_tick.lazy_json_backends
       pip_check: false
       python_version:
         - ${{ python_min }}.*
