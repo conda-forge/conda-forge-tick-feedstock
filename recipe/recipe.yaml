@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.12"
   name: conda-forge-tick
-  version: "2026.12.103"
+  version: "2026.12.108"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-forge-bot/archive/refs/tags/${{ version }}.tar.gz
-  sha256: d934383de97935ef4efa9b15130a240cae8e4dccd7c18164fd1ad6ea977efd42
+  sha256: 54af16443f1fb2d867f6c1d0be3d0708f6ae0691d892f2533e0d45916f10268e
 
 build:
   number: 0
@@ -52,7 +52,6 @@ requirements:
     - frozendict
     - git !=2.50
     - github3.py
-    - grayskull >=3.1.1
     - jinja2
     - lockfile
     - mamba >=0.23
